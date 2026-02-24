@@ -27,8 +27,8 @@ export async function onRequest(context) {
             "paymentSession": {
                 "actionType": "PAY",
                 "amount": amountCents,
-                "resultUrl": "https://IL_TUO_SITO.pages.dev/successo.html", // <-- Inserisci il link corretto
-                "cancelUrl": "https://IL_TUO_SITO.pages.dev/errore.html"    // <-- Inserisci il link corretto
+                "resultUrl": "https://danypizza.pages.dev/successo.html", // <-- Inserisci il link corretto
+                "cancelUrl": "https://danypizza.pages.dev/errore.html"    // <-- Inserisci il link corretto
             }
         };
 
